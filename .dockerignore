@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.idea/
+.vscode/
+.git/
+uploads/
+docs/
+求职简历/
+_resume_src/
+_archive/
+evaluation/
+algorithm/

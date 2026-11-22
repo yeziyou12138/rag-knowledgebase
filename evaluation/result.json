@@ -1,0 +1,706 @@
+{
+  "kb_id": 27,
+  "top_k": 5,
+  "hit_count": 25,
+  "total": 25,
+  "hit_rate": 100.0,
+  "results": [
+    {
+      "id": "1",
+      "question": "买的水果收到就烂了，还能退吗？",
+      "category": "口语化",
+      "anchor": "生鲜食品类商品不支持无理由退货",
+      "hit": true,
+      "top_score": 0.6342,
+      "hit_filename": "after_sales_detail.txt",
+      "hit_chunk_index": 2,
+      "actual_top3": [
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 2,
+          "score": 0.6342
+        },
+        {
+          "filename": "return_policy_extra.txt",
+          "chunk_index": 0,
+          "score": 0.6049
+        },
+        {
+          "filename": "rules.txt",
+          "chunk_index": 0,
+          "score": 0.5957
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "question": "密码输错好几次账号被锁了怎么办？",
+      "category": "口语化",
+      "anchor": "连续5次输入错误密码将触发账户临时锁定",
+      "hit": true,
+      "top_score": 0.6267,
+      "hit_filename": "account_security.txt",
+      "hit_chunk_index": 1,
+      "actual_top3": [
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 1,
+          "score": 0.6267
+        },
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 0,
+          "score": 0.5706
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 4,
+          "score": 0.4522
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "question": "发票开错了能重开吗？",
+      "category": "口语化",
+      "anchor": "已开具的发票如需红冲，需在开票之日起90天内提交申请",
+      "hit": true,
+      "top_score": 0.5618,
+      "hit_filename": "invoice_rules.txt",
+      "hit_chunk_index": 3,
+      "actual_top3": [
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 3,
+          "score": 0.5618
+        },
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 4,
+          "score": 0.5548
+        },
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 1,
+          "score": 0.515
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "question": "买东西用了一张优惠券，退了一部分钱怎么算？",
+      "category": "口语化",
+      "anchor": "部分退款金额 = 实付金额 × (退款商品原价 / 订单总原价)",
+      "hit": true,
+      "top_score": 0.6807,
+      "hit_filename": "payment_refund.txt",
+      "hit_chunk_index": 3,
+      "actual_top3": [
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 5,
+          "score": 0.6807
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 3,
+          "score": 0.6571
+        },
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 5,
+          "score": 0.6286
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "question": "仓库盘点发现少了东西怎么处理？",
+      "category": "口语化",
+      "anchor": "盘盈盘亏差异需在3个工作日内查明原因并形成书面报告",
+      "hit": true,
+      "top_score": 0.5502,
+      "hit_filename": "warehouse_mgmt.txt",
+      "hit_chunk_index": 3,
+      "actual_top3": [
+        {
+          "filename": "warehouse_mgmt.txt",
+          "chunk_index": 6,
+          "score": 0.5502
+        },
+        {
+          "filename": "warehouse_mgmt.txt",
+          "chunk_index": 3,
+          "score": 0.5405
+        },
+        {
+          "filename": "warehouse_mgmt.txt",
+          "chunk_index": 0,
+          "score": 0.5014
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "question": "邮费谁出？",
+      "category": "同义改写",
+      "anchor": "因商品质量问题产生的退货运费由平台承担",
+      "hit": true,
+      "top_score": 0.4472,
+      "hit_filename": "after_sales_detail.txt",
+      "hit_chunk_index": 4,
+      "actual_top3": [
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 4,
+          "score": 0.4472
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 6,
+          "score": 0.4415
+        },
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 7,
+          "score": 0.4165
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "question": "商家多久能把货发出来？",
+      "category": "同义改写",
+      "anchor": "订单付款成功后，商家需在48小时内完成出库发货",
+      "hit": true,
+      "top_score": 0.6146,
+      "hit_filename": "logistics_terms.md",
+      "hit_chunk_index": 0,
+      "actual_top3": [
+        {
+          "filename": "logistics_terms.md",
+          "chunk_index": 0,
+          "score": 0.6146
+        },
+        {
+          "filename": "rules.txt",
+          "chunk_index": 1,
+          "score": 0.5636
+        },
+        {
+          "filename": "rules.md",
+          "chunk_index": 1,
+          "score": 0.5554
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "question": "积分会不会过期？",
+      "category": "同义改写",
+      "anchor": "积分有效期为自获得之日起12个月",
+      "hit": true,
+      "top_score": 0.6373,
+      "hit_filename": "member_points.txt",
+      "hit_chunk_index": 0,
+      "actual_top3": [
+        {
+          "filename": "member_points.txt",
+          "chunk_index": 0,
+          "score": 0.6373
+        },
+        {
+          "filename": "member_points.txt",
+          "chunk_index": 1,
+          "score": 0.5998
+        },
+        {
+          "filename": "rules.txt",
+          "chunk_index": 2,
+          "score": 0.5897
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "question": "想注销账号有什么前提条件？",
+      "category": "同义改写",
+      "anchor": "账户余额为零、无未完成订单、无售后纠纷、无欠款",
+      "hit": true,
+      "top_score": 0.5815,
+      "hit_filename": "account_security.txt",
+      "hit_chunk_index": 3,
+      "actual_top3": [
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 3,
+          "score": 0.5815
+        },
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 4,
+          "score": 0.5688
+        },
+        {
+          "filename": "supplier_onboarding.txt",
+          "chunk_index": 5,
+          "score": 0.4331
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "question": "供应商保证金交多少？",
+      "category": "同义改写",
+      "anchor": "普通类目5,000元，食品类目10,000元",
+      "hit": true,
+      "top_score": 0.6294,
+      "hit_filename": "supplier_onboarding.txt",
+      "hit_chunk_index": 1,
+      "actual_top3": [
+        {
+          "filename": "supplier_onboarding.txt",
+          "chunk_index": 2,
+          "score": 0.6294
+        },
+        {
+          "filename": "supplier_onboarding.txt",
+          "chunk_index": 4,
+          "score": 0.6136
+        },
+        {
+          "filename": "supplier_onboarding.txt",
+          "chunk_index": 0,
+          "score": 0.5343
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "question": "双11买的衣服穿了两天觉得不好看，还能退吗？",
+      "category": "具体场景",
+      "anchor": "签收商品后7天内发起无理由退货申请",
+      "hit": true,
+      "top_score": 0.5964,
+      "hit_filename": "after_sales_detail.txt",
+      "hit_chunk_index": 0,
+      "actual_top3": [
+        {
+          "filename": "return_policy_extra.txt",
+          "chunk_index": 0,
+          "score": 0.5964
+        },
+        {
+          "filename": "rules.txt",
+          "chunk_index": 0,
+          "score": 0.5466
+        },
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 2,
+          "score": 0.541
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "question": "信用卡付的钱退款要等多久才到账？",
+      "category": "具体场景",
+      "anchor": "信用卡：5-7个工作日（含发卡行处理时间）",
+      "hit": true,
+      "top_score": 0.7639,
+      "hit_filename": "payment_refund.txt",
+      "hit_chunk_index": 1,
+      "actual_top3": [
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 1,
+          "score": 0.7639
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 1,
+          "score": 0.6896
+        },
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 5,
+          "score": 0.5881
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "question": "我在外地出差登录账号被限制了是怎么回事？",
+      "category": "具体场景",
+      "anchor": "异地登录（跨省或跨国）将触发风控预警",
+      "hit": true,
+      "top_score": 0.5284,
+      "hit_filename": "account_security.txt",
+      "hit_chunk_index": 2,
+      "actual_top3": [
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 2,
+          "score": 0.5284
+        },
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 1,
+          "score": 0.4793
+        },
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 0,
+          "score": 0.4354
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "question": "秒杀没抢到，系统卡了，能给补偿吗？",
+      "category": "具体场景",
+      "anchor": "因系统故障导致用户未能成功参与秒杀的，平台将在核实后补发等值优惠券作为补偿",
+      "hit": true,
+      "top_score": 0.5919,
+      "hit_filename": "promotion_rules.txt",
+      "hit_chunk_index": 2,
+      "actual_top3": [
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 2,
+          "score": 0.5919
+        },
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 3,
+          "score": 0.4992
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 2,
+          "score": 0.4932
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "question": "供应商卖假货被抓到会怎样？",
+      "category": "具体场景",
+      "anchor": "售假、虚假交易、刷单炒信、泄露用户信息，每次扣保证金5,000-20,000元",
+      "hit": true,
+      "top_score": 0.615,
+      "hit_filename": "supplier_onboarding.txt",
+      "hit_chunk_index": 4,
+      "actual_top3": [
+        {
+          "filename": "supplier_onboarding.txt",
+          "chunk_index": 4,
+          "score": 0.615
+        },
+        {
+          "filename": "supplier_onboarding.txt",
+          "chunk_index": 0,
+          "score": 0.4682
+        },
+        {
+          "filename": "warehouse_mgmt.txt",
+          "chunk_index": 7,
+          "score": 0.4633
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "question": "退货的时候运费有争议找谁解决？处理要多久？",
+      "category": "跨文档多跳",
+      "anchor": "用户对退货运费责任提出异议的，客服需在核实订单信息及退货原因后的1个工作日内给出裁定",
+      "hit": true,
+      "top_score": 0.6662,
+      "hit_filename": "customer_service_workflow.txt",
+      "hit_chunk_index": 6,
+      "actual_top3": [
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 6,
+          "score": 0.6662
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 6,
+          "score": 0.6656
+        },
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 4,
+          "score": 0.6299
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "question": "仓库缺货了客服那边怎么处理？",
+      "category": "跨文档多跳",
+      "anchor": "缺货导致订单无法按时发出的，仓库需在1小时内通知客服团队",
+      "hit": true,
+      "top_score": 0.6531,
+      "hit_filename": "warehouse_mgmt.txt",
+      "hit_chunk_index": 6,
+      "actual_top3": [
+        {
+          "filename": "warehouse_mgmt.txt",
+          "chunk_index": 6,
+          "score": 0.6531
+        },
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 3,
+          "score": 0.64
+        },
+        {
+          "filename": "rules.md",
+          "chunk_index": 1,
+          "score": 0.5515
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "question": "用了优惠券的订单全额退款后券还给我吗？",
+      "category": "跨文档多跳",
+      "anchor": "使用优惠券的订单发生全额退款时，优惠券不予退还",
+      "hit": true,
+      "top_score": 0.7292,
+      "hit_filename": "payment_refund.txt",
+      "hit_chunk_index": 4,
+      "actual_top3": [
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 5,
+          "score": 0.7292
+        },
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 1,
+          "score": 0.6658
+        },
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 1,
+          "score": 0.6326
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "question": "投诉处理不满意还能往上反映吗？",
+      "category": "跨文档多跳",
+      "anchor": "未能达成和解的升级至客服总监裁决",
+      "hit": true,
+      "top_score": 0.5453,
+      "hit_filename": "customer_service_workflow.txt",
+      "hit_chunk_index": 6,
+      "actual_top3": [
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 5,
+          "score": 0.5453
+        },
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 4,
+          "score": 0.448
+        },
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 6,
+          "score": 0.4355
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "question": "赠品坏了能换吗？退货的时候赠品要不要一起退？",
+      "category": "跨文档多跳",
+      "anchor": "赠品本身存在质量问题的，可申请更换同款赠品",
+      "hit": true,
+      "top_score": 0.7845,
+      "hit_filename": "promotion_rules.txt",
+      "hit_chunk_index": 4,
+      "actual_top3": [
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 4,
+          "score": 0.7845
+        },
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 5,
+          "score": 0.7634
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 5,
+          "score": 0.6256
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "question": "退换货的运费到底怎么算？我之前问过说商家承担，这次又说我自己出？",
+      "category": "干扰项",
+      "anchor": "退货运费责任划分：因商品质量问题产生的退货运费由平台承担；因用户个人原因",
+      "hit": true,
+      "top_score": 0.6207,
+      "hit_filename": "after_sales_detail.txt",
+      "hit_chunk_index": 4,
+      "actual_top3": [
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 4,
+          "score": 0.6207
+        },
+        {
+          "filename": "rules.txt",
+          "chunk_index": 0,
+          "score": 0.5776
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 6,
+          "score": 0.5596
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "question": "退款一般几天能到？上次等了快一周还没收到",
+      "category": "干扰项",
+      "anchor": "退款将在退货商品验收合格后的1-3个工作日内原路退回至用户支付账户",
+      "hit": true,
+      "top_score": 0.6947,
+      "hit_filename": "after_sales_detail.txt",
+      "hit_chunk_index": 1,
+      "actual_top3": [
+        {
+          "filename": "after_sales_detail.txt",
+          "chunk_index": 1,
+          "score": 0.6947
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 1,
+          "score": 0.6629
+        },
+        {
+          "filename": "payment_refund.txt",
+          "chunk_index": 2,
+          "score": 0.6076
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "question": "电子发票和纸质发票效力一样吗？公司报销能用电子的吗？",
+      "category": "干扰项",
+      "anchor": "电子发票与纸质发票具有同等法律效力",
+      "hit": true,
+      "top_score": 0.6849,
+      "hit_filename": "invoice_rules.txt",
+      "hit_chunk_index": 2,
+      "actual_top3": [
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 2,
+          "score": 0.6849
+        },
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 1,
+          "score": 0.4912
+        },
+        {
+          "filename": "invoice_rules.txt",
+          "chunk_index": 0,
+          "score": 0.4871
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "question": "满减和优惠券能一起用吗？最多叠几层？",
+      "category": "干扰项",
+      "anchor": "同一订单最多叠加3层优惠",
+      "hit": true,
+      "top_score": 0.7886,
+      "hit_filename": "promotion_rules.txt",
+      "hit_chunk_index": 0,
+      "actual_top3": [
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 0,
+          "score": 0.7886
+        },
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 1,
+          "score": 0.643
+        },
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 2,
+          "score": 0.5233
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "question": "账号被盗了怎么办？平台赔不赔？",
+      "category": "干扰项",
+      "anchor": "因用户自身原因（如泄露密码、点击钓鱼链接）导致的账户损失，平台不承担赔偿责任",
+      "hit": true,
+      "top_score": 0.6708,
+      "hit_filename": "account_security.txt",
+      "hit_chunk_index": 6,
+      "actual_top3": [
+        {
+          "filename": "account_security.txt",
+          "chunk_index": 6,
+          "score": 0.6708
+        },
+        {
+          "filename": "promotion_rules.txt",
+          "chunk_index": 5,
+          "score": 0.5358
+        },
+        {
+          "filename": "customer_service_workflow.txt",
+          "chunk_index": 6,
+          "score": 0.5113
+        }
+      ]
+    }
+  ],
+  "category_stats": {
+    "口语化": {
+      "hit": 5,
+      "total": 5
+    },
+    "同义改写": {
+      "hit": 5,
+      "total": 5
+    },
+    "具体场景": {
+      "hit": 5,
+      "total": 5
+    },
+    "跨文档多跳": {
+      "hit": 5,
+      "total": 5
+    },
+    "干扰项": {
+      "hit": 5,
+      "total": 5
+    }
+  }
+}
